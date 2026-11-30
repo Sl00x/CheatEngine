@@ -1,0 +1,38 @@
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+.mypy_cache/
+.pytest_cache/
+
+# ---- Visual Studio ----
+.vs/
+*.user
+*.suo
+
+# ---- C++ / CMake build output ----
+build/
+builds/
+*.obj
+*.o
+*.lib
+*.a
+*.exp
+*.ilk
+*.pdb
+
+# ---- Compiled binaries (rebuild from source) ----
+*.dll
+*.exe
+
+# ---- .NET test target build output ----
+[Bb]in/
+[Oo]bj/
+
+# ---- Misc ----
+*.log
+Thumbs.db
+.DS_Store
